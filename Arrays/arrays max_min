@@ -1,0 +1,19 @@
+import array as arr
+def max_min(array):
+    z=len(array)
+    max=array[0]
+    min=array[0]
+    for i in range (z):
+        if array[i]>=max:
+            max=array[i]
+            a=i
+        
+        if array[i]<=min:
+            min=array[i]
+            b=i
+    print("tho position of max no is:",a,"and the max no is",max)  
+    print("tho position of min no is:",b,"and the min no is",min)
+
+array=arr.array('i',[-9,-8,-1,-5,-10])
+
+max_min(array)
