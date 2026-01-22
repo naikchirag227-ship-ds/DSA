@@ -1,0 +1,15 @@
+import array as arr
+
+def move_zeros(array):
+    result = []
+    zeros = 0
+    for num in array:
+        if num != 0:
+            result.append(num)
+        else:
+            zeros += 1
+    result.extend([0]*zeros)
+    return arr.array('i', result)
+
+array = arr.array('i', [1,0,0,8,5,0,0])
+print(move_zeros(array))
