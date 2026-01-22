@@ -1,0 +1,10 @@
+import array as arr
+def search(array,target):
+    a=len(array)
+    for i in range(a):
+        if array[i]==target:
+            return "the postion of target is",i
+    return "target not found"
+
+array=arr.array('i',[1,2,3,4,5])
+print(search(array,4))
