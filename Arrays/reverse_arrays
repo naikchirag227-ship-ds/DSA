@@ -1,0 +1,10 @@
+import array as arr
+def reveerse(array):
+    array2=[]
+    a=len(array)
+    for i in range(a):
+        array2.append(array[-i-1])
+    print(array2)
+
+array=arr.array('i',[1,2,3,4,5])
+reveerse(array)
